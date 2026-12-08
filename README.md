@@ -93,6 +93,12 @@ A threat intelligence assessment of sahibinden.com built entirely from passive r
 link to the report -----------> https://github.com/laufey03/Threat-intelligence--portfolio-/blob/main/OSINT%20Domain%20Unmasking%20Report.pdf
 
 
+### 7. Dark Web Report on Leak Site Claim 
+
+This Dark web Report is based on the passive reconnaissance of a Darkweb Leaksite claim of FoxConn breach by the threat actor called White armour . This Report gives a verdict about the claim made by the threat actor and lists the evidences on the internet sequentially. 
+
+link to the report ------------>https://github.com/laufey03/Threat-intelligence--portfolio-/blob/main/DarkWeb_Report/FoxxConn_%20DarkWeb_%20.pdf
+
 
 
 ## SKILLS 
@@ -105,6 +111,7 @@ link to the report -----------> https://github.com/laufey03/Threat-intelligence-
 - Security tool development
 - CVE lookup tool development
 - Phishing email analysis
+- Darkweb Intelligence
 - OSINT
 
 
